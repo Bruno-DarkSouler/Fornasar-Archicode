@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html{
+    min-height: 100%;
+}
+
+body{
+    height: 100vh;
+    background-color: lightseagreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+form{
+    width: 60%;
+}
+
+legend{
+    text-align: center;
+    font-size: 3rem;
+}
+
+label{
+    padding-top: 1rem;
+}

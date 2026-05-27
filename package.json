@@ -1,8 +1,26 @@
 {
-  "devDependencies": {
-    "typescript": "^6.0.3"
+  "name": "fornasar-archicode",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Bruno-DarkSouler/Fornasar-Archicode#readme",
+  "bugs": {
+    "url": "https://github.com/Bruno-DarkSouler/Fornasar-Archicode/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bruno-DarkSouler/Fornasar-Archicode.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
     "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
   }
 }
